@@ -12,8 +12,8 @@ such as `192.168.77.1`). No real passwords, keys or network details are stored i
 | Folder | Contents |
 | --- | --- |
 | `pdf/` | Finished PDFs. The full build manual, plus the pocket cards in three layouts (5x3 index cards, letter sheets with three cards per page, and the original card set). Each has a `-PRINT` version tuned for home printers. |
-| `src/` | Sources. `data.py` holds the card content, `build.py` builds the card HTML, `small.py` builds the 5x3 and letter layouts, `style.css` styles them, and `cover*.html` / `banner.html` are the cover and store banner designs. |
-| `images/` | Rendered cover (screen and print), store banner, and the cut-out photo used in them. |
+| `src/` | Sources. `data.py` holds the card content, `build.py` builds the card HTML, `small.py` builds the 5x3 and letter layouts, `style.css` styles them, and `cover*.html`, `banner.html` and `social-preview.html` are the cover, store banner and social preview designs. |
+| `images/` | Rendered cover (screen and print), store banner, GitHub social preview (1280x640), and the cut-out photo used in them. |
 | `promo/` | Teaser YouTube Short, its HTML source and render script, and the voiceover script. |
 
 ## Rebuilding the pocket cards
