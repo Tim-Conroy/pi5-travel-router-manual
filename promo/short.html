@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--navy:#0b1b33;--navy2:#12284a;--mint:#3ee6b0;--cream:#f5efe2;--muted:#9fb3cc;--amber:#ffc65c;--line:#2b4a74}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:var(--navy);font-family:'Inter',sans-serif;color:var(--cream)}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(ellipse 80% 50% at 50% 48%,#17375f 0%,var(--navy) 72%)}
+#grid{position:absolute;inset:-60px;opacity:.07;background-image:linear-gradient(var(--muted) 2px,transparent 2px),linear-gradient(90deg,var(--muted) 2px,transparent 2px);background-size:60px 60px}
+.a{position:absolute;opacity:0;will-change:transform,opacity}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-weight:700;letter-spacing:.2em;color:var(--mint);font-size:34px}
+.amber{color:var(--amber)} .mint{color:var(--mint)} .muted{color:var(--muted)}
+h1{font-family:'Inter Display','Inter',sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.02}
+.big{font-size:118px} .mid{font-size:92px} .sm{font-size:46px;line-height:1.3;font-weight:500}
+.center{left:80px;right:80px;text-align:center}
+.mono{font-family:'JetBrains Mono',monospace}
+.sniff{left:90px;right:90px;font-family:'JetBrains Mono',monospace;font-size:31px;line-height:1.75;color:var(--amber);background:rgba(40,25,5,.45);border:2px solid rgba(255,198,92,.45);border-radius:22px;padding:30px 36px}
+.sniff div{white-space:nowrap;overflow:hidden}
+.chip{left:90px;right:90px;border:3px solid var(--line);background:rgba(18,40,74,.85);border-radius:30px;padding:34px 38px;display:flex;gap:34px;align-items:center}
+.chip .dot{flex:none;width:96px;height:96px;border-radius:24px;background:rgba(62,230,176,.14);border:3px solid var(--mint);display:grid;place-items:center;color:var(--mint);font-weight:800;font-size:46px}
+.chip b{display:block;font-size:50px;font-weight:800}
+.chip small{display:block;font-size:35px;color:var(--muted);margin-top:6px;line-height:1.25}
+.check{left:120px;right:90px;font-size:52px;font-weight:700;display:flex;gap:28px;align-items:center}
+.check i{font-style:normal;flex:none;width:72px;height:72px;border-radius:50%;background:var(--mint);color:var(--navy);display:grid;place-items:center;font-size:44px;font-weight:900}
+.tim{width:560px;height:700px;background:url(tim-cut.png) center top/cover no-repeat;-webkit-mask-image:radial-gradient(ellipse 62% 60% at 50% 42%,#000 60%,transparent 100%);filter:drop-shadow(0 0 40px rgba(62,230,176,.3))}
+.cover{width:780px;height:1009px;background:url(cover-portrait-1700x2200.png) center/cover;border-radius:22px;box-shadow:0 30px 90px rgba(0,0,0,.6),0 0 0 3px rgba(62,230,176,.5),0 0 80px rgba(62,230,176,.25)}
+.btn{left:170px;right:170px;text-align:center;background:var(--mint);color:var(--navy);font-weight:900;font-size:54px;border-radius:999px;padding:30px 0;box-shadow:0 0 60px rgba(62,230,176,.45)}
+#flash{position:absolute;inset:0;background:var(--mint);opacity:0;pointer-events:none}
+</style></head>
+<body><div id="stage"><div id="grid"></div>
+
+<!-- S1 hook 0-4.2 -->
+<div class="a eyebrow center" style="top:260px" data-t="0.1 4.2 up">CHECKING IN TO A HOTEL?</div>
+<h1 class="a big center" style="top:360px" data-t="0.35 4.2 up">That free<br>Wi-Fi is</h1>
+<h1 class="a big center amber" style="top:610px" data-t="0.9 4.2 pop">not private.</h1>
+<div class="a sniff" style="top:860px" data-t="1.4 4.2 up" id="sniff">
+  <div data-ty="1.6">&gt; new device: iPhone-14</div>
+  <div data-ty="2.0">&gt; visiting: mybank.com</div>
+  <div data-ty="2.4">&gt; dns: mail · maps · photos</div>
+  <div data-ty="2.8">&gt; who else is on here? ??</div>
+</div>
+<div class="a sm center muted" style="top:1250px" data-t="2.6 4.2 up">Anyone on that network can<br>see where your devices go.</div>
+
+<!-- S2 so I built 4.2-8.4 -->
+<div class="a tim" style="left:260px;top:170px" data-t="4.35 8.4 up"></div>
+<h1 class="a mid center" style="top:880px" data-t="4.6 8.4 up">So I built my own</h1>
+<h1 class="a mid center mint" style="top:985px" data-t="4.9 8.4 up">private travel router.</h1>
+<svg class="a" style="left:290px;top:1150px" width="500" height="330" viewBox="0 0 500 330" data-t="5.5 8.4 pop">
+  <rect x="10" y="10" width="480" height="300" rx="26" fill="#127a4c" stroke="#3ee6b0" stroke-width="4"/>
+  <g fill="#e9d48a"><circle cx="40" cy="40" r="12"/><circle cx="460" cy="40" r="12"/><circle cx="40" cy="280" r="12"/><circle cx="460" cy="280" r="12"/></g>
+  <g fill="#0b1b33">
+  <rect x="80" y="28" width="340" height="22" rx="4"/>
+  <rect x="150" y="110" width="140" height="140" rx="10"/>
+  <rect x="320" y="120" width="70" height="90" rx="6"/>
+  </g>
+  <g fill="#c9d3de"><rect x="410" y="230" width="80" height="60" rx="5"/><rect x="18" y="150" width="60" height="44" rx="4"/></g>
+  <text x="220" y="190" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="34" fill="#3ee6b0">Pi 5</text>
+</svg>
+<div class="a eyebrow center" style="top:1520px;font-size:30px" data-t="6.0 8.4 up">RASPBERRY PI 5 · PI OS TRIXIE</div>
+
+<!-- S3 diagram 8.4-14.6 -->
+<div class="a eyebrow center" style="top:170px" data-t="8.5 14.6 up">HOW IT WORKS</div>
+<svg class="a" id="diag" style="left:0;top:240px" width="1080" height="1280" viewBox="0 0 1080 1280" data-t="8.5 14.6 fade">
+  <defs>
+    <radialGradient id="glow"><stop offset="0" stop-color="#3ee6b0" stop-opacity=".35"/><stop offset="1" stop-color="#3ee6b0" stop-opacity="0"/></radialGradient>
+    <radialGradient id="hot"><stop offset="0" stop-color="#ffc65c" stop-opacity=".22"/><stop offset="1" stop-color="#ffc65c" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g id="dev" stroke="#f5efe2" stroke-width="6" fill="none" stroke-linejoin="round">
+    <rect x="300" y="40" width="96" height="170" rx="18"/><line x1="332" y1="190" x2="364" y2="190"/>
+    <rect x="520" y="80" width="210" height="130" rx="12"/><path d="M490 230 H760 L742 210 H508 Z"/>
+  </g>
+  <text x="540" y="290" text-anchor="middle" font-family="Inter" font-size="34" fill="#9fb3cc">Your phone &amp; laptop</text>
+  <g id="waves" stroke="#3ee6b0" stroke-width="7" fill="none" stroke-linecap="round">
+    <path d="M490 330 q50 20 100 0"/><path d="M470 360 q70 30 140 0"/><path d="M450 390 q90 40 180 0"/>
+  </g>
+  <text x="680" y="380" font-family="JetBrains Mono" font-weight="700" font-size="30" fill="#3ee6b0">WPA3</text>
+  <g id="shield">
+    <circle cx="540" cy="600" r="230" fill="url(#glow)"/>
+    <path d="M540 440 L680 495 V600 C680 690 620 745 540 780 C460 745 400 690 400 600 V495 Z" fill="#0f2a4a" stroke="#3ee6b0" stroke-width="7"/>
+    <rect x="490" y="585" width="100" height="80" rx="10" fill="#f5efe2"/>
+    <path d="M508 585 V555 a32 32 0 0 1 64 0 V585" fill="none" stroke="#f5efe2" stroke-width="12"/>
+    <circle cx="540" cy="618" r="11" fill="#0b1b33"/><rect x="535" y="620" width="10" height="26" fill="#0b1b33"/>
+  </g>
+  <text x="540" y="830" text-anchor="middle" font-family="Inter" font-size="34" fill="#9fb3cc">Your Pi travel router</text>
+  <circle cx="300" cy="1010" r="190" fill="url(#hot)"/>
+  <circle cx="780" cy="1010" r="190" fill="url(#hot)"/>
+  <text id="untr" x="140" y="960" font-family="JetBrains Mono" font-size="24" letter-spacing="2" fill="#ffc65c">PUBLIC WI-FI</text>
+  <rect x="470" y="860" width="140" height="270" rx="70" fill="rgba(62,230,176,.08)" stroke="#3ee6b0" stroke-width="5"/>
+  <g id="tunnel" font-family="JetBrains Mono" font-size="34" font-weight="700" fill="#3ee6b0" text-anchor="middle"></g>
+  <text x="640" y="1000" font-family="JetBrains Mono" font-weight="700" font-size="24" fill="#3ee6b0">ENCRYPTED</text>
+  <text x="640" y="1032" font-family="JetBrains Mono" font-weight="700" font-size="24" fill="#3ee6b0">VPN TUNNEL</text>
+  <g stroke="#f5efe2" stroke-width="5" fill="none"><circle cx="540" cy="1200" r="52"/><ellipse cx="540" cy="1200" rx="22" ry="52"/><line x1="488" y1="1200" x2="592" y2="1200"/></g>
+  <text x="620" y="1212" font-family="Inter" font-size="34" fill="#9fb3cc">Internet</text>
+</svg>
+<h1 class="a mid center" style="top:1540px;font-size:76px" data-t="10.6 14.6 up">Every device. <span class="mint">Encrypted.</span></h1>
+
+<!-- S4 features 14.6-20.2 -->
+<div class="a eyebrow center" style="top:230px" data-t="14.7 20.2 up">WHAT YOU'LL BUILD</div>
+<div class="a chip" style="top:330px" data-t="14.9 20.2 left"><div class="dot">3</div><div><b>WPA3-only Wi-Fi</b><small>Your own private network. No WPA2 fallback.</small></div></div>
+<div class="a chip" style="top:590px" data-t="15.8 20.2 left"><div class="dot">&#8644;</div><div><b>WireGuard VPN</b><small>Full tunnel. No apps on your devices.</small></div></div>
+<div class="a chip" style="top:850px" data-t="16.7 20.2 left"><div class="dot">&#215;</div><div><b>Kill switch</b><small>VPN drops? Traffic stops, never leaks.</small></div></div>
+<div class="a chip" style="top:1110px" data-t="17.6 20.2 left"><div class="dot">&#8856;</div><div><b>Pi-hole ad blocking</b><small>Ads, trackers and malware sites blocked.</small></div></div>
+<div class="a sm center mint" style="top:1400px;font-weight:700" data-t="18.5 20.2 up">Hotel · RV park · Café · Starlink</div>
+
+<!-- S5 step by step 20.2-24.4 -->
+<h1 class="a mid center" style="top:270px" data-t="20.3 24.4 up">Step by step.</h1>
+<h1 class="a mid center mint" style="top:380px;font-size:74px" data-t="20.6 24.4 up">No tech background needed.</h1>
+<div class="a check" style="top:620px" data-t="21.1 24.4 left"><i>&#10003;</i>Full parts list</div>
+<div class="a check" style="top:760px" data-t="21.5 24.4 left"><i>&#10003;</i>Every command, explained</div>
+<div class="a check" style="top:900px" data-t="21.9 24.4 left"><i>&#10003;</i>Hotel login-page fix</div>
+<div class="a check" style="top:1040px" data-t="22.3 24.4 left"><i>&#10003;</i>Pocket cards for the road</div>
+<div class="a check" style="top:1180px" data-t="22.7 24.4 left"><i>&#10003;</i>Troubleshooting guide</div>
+
+<!-- S6 CTA 24.4-30 -->
+<div class="a cover" style="left:150px;top:150px" data-t="24.5 30.5 zoom"></div>
+<h1 class="a mid center" style="top:1220px;font-size:84px" data-t="25.3 30.5 up">Get the manual</h1>
+<div class="a btn" style="top:1350px" data-t="25.8 30.5 pop">Link in description</div>
+<div class="a eyebrow center" style="top:1510px;font-size:28px;color:var(--muted)" data-t="26.3 30.5 up">BROS WHO KNOW STUFF · BY TIM CONROY</div>
+
+<div id="flash"></div>
+</div>
+<script>
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+const ease=x=>1-Math.pow(1-clamp(x,0,1),3);
+const back=x=>{x=clamp(x,0,1);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const els=[...document.querySelectorAll('[data-t]')].map(e=>{const [a,b,fx]=e.dataset.t.split(' ');return {e,a:+a,b:+b,fx}});
+const types=[...document.querySelectorAll('[data-ty]')].map(e=>({e,t:+e.dataset.ty,txt:e.textContent}));
+const tun=document.getElementById('tunnel');
+const glyphs='01#x9%a7*f3k$Q@z8&';
+const shield=document.getElementById('shield'), waves=document.getElementById('waves');
+window.render=function(t){
+  for(const o of els){
+    const pin=(t-o.a)/0.5, pout=(o.b-t)/0.35;
+    const vis=Math.min(ease(pin),ease(pout));
+    let tr='';
+    if(o.fx==='up') tr=`translateY(${(1-ease(pin))*60}px)`;
+    else if(o.fx==='left') tr=`translateX(${(1-ease(pin))*-140}px)`;
+    else if(o.fx==='pop') tr=`scale(${0.6+0.4*back(pin)})`;
+    else if(o.fx==='zoom') tr=`scale(${0.85+0.15*ease((t-o.a)/0.9)+0.03*clamp((t-o.a-1)/5,0,1)})`;
+    o.e.style.opacity=vis; o.e.style.transform=tr;
+  }
+  for(const y of types){const n=Math.floor(clamp((t-y.t)/0.35,0,1)*y.txt.length);y.e.textContent=y.txt.slice(0,n)+(n>0&&n<y.txt.length?'▌':'');}
+  // tunnel glyphs flowing down
+  let s='';for(let i=0;i<7;i++){const y=880+((t*160+i*40)%250);const g=glyphs[(i*7+Math.floor(t*6))%glyphs.length];const op=Math.sin(Math.PI*(y-880)/250);s+=`<text x="540" y="${y+12}" opacity="${op.toFixed(2)}">${g}</text>`;}
+  tun.innerHTML=s;
+  const pulse=1+0.04*Math.sin(t*5);
+  shield.setAttribute('transform',`translate(540 600) scale(${pulse}) translate(-540 -600)`);
+  waves.querySelectorAll('path').forEach((p,i)=>p.setAttribute('opacity',(0.35+0.65*Math.max(0,Math.sin(t*6-i*1.1))).toFixed(2)));
+  document.getElementById('grid').style.transform=`translateY(${(t*12)%60}px)`;
+  // scene-cut flashes
+  let f=0;for(const c of [4.2,8.4,14.6,20.2,24.4]){const d=t-c;if(d>=-0.05&&d<0.3)f=Math.max(f,0.18*(1-d/0.3));}
+  document.getElementById('flash').style.opacity=f;
+};
+render(0);
+</script></body></html>
