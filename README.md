@@ -129,6 +129,11 @@ none and background graphics on.
 
 - [RPi-Private-Router](https://github.com/Tim-Conroy/RPi-Private-Router): the router scripts the manual installs.
 
+## License
+
+Free to download, print and share under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+Please credit Tim Conroy / Bros Who Know Stuff, and don't sell it.
+
 ## Disclaimer
 
 Provided as is, for educational use, with no warranty. You build and use the router at your
@@ -139,4 +144,4 @@ trademarks of their owners; this project isn't affiliated with or endorsed by an
 
 ---
 
-<p align="center">© 2026 Tim Conroy · Bros Who Know Stuff · Edition 1.0</p>
+<p align="center">© 2026 Tim Conroy · Bros Who Know Stuff · Edition 1.0 · CC BY-NC 4.0</p>
